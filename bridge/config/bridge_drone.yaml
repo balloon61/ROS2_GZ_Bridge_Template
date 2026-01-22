@@ -1,0 +1,76 @@
+
+
+
+
+
+- gz_topic_name: /clock
+  gz_type_name: gz.msgs.Clock
+  ros_topic_name: /clock
+  ros_type_name: rosgraph_msgs/msg/Clock
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/X4/pose
+  gz_type_name: gz.msgs.Pose
+  ros_topic_name: /pose
+  ros_type_name: geometry_msgs/msg/PoseStamped
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/X4/odometry
+  gz_type_name: gz.msgs.Odometry
+  ros_topic_name: /odometry
+  ros_type_name: nav_msgs/msg/Odometry
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/X4/odometry_with_covariance
+  gz_type_name: gz.msgs.Odometry
+  ros_topic_name: /odometry_with_covariance
+  ros_type_name: nav_msgs/msg/Odometry
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/X4/tf
+  gz_type_name: gz.msgs.Pose_V
+  ros_topic_name: /tf
+  ros_type_name: tf2_msgs/msg/TFMessage
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /X4/gazebo/command/twist
+  gz_type_name: gz.msgs.Twist
+  ros_topic_name: /cmd_vel
+  ros_type_name: geometry_msgs/msg/Twist
+  direction: BIDIRECTIONAL
+
+- gz_topic_name: /world/multicopter/model/X4/link/base_link/sensor/camera_front/camera_info
+  gz_type_name: gz.msgs.CameraInfo
+  ros_topic_name: /X4/camera_front/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /world/multicopter/model/X4/link/base_link/sensor/camera_front/image
+  gz_type_name: gz.msgs.Image
+  ros_topic_name: /X4/camera_front/image_raw
+  ros_type_name: sensor_msgs/msg/Image
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /world/multicopter/state
+  gz_type_name: gz.msgs.Model
+  ros_topic_name: /state
+  ros_type_name: std_msgs/msg/String
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /world/multicopter/stats
+  gz_type_name: gz.msgs.Stats
+  ros_topic_name: /stats
+  ros_type_name: std_msgs/msg/String
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /world/multicopter/light_config
+  gz_type_name: gz.msgs.LightConfig
+  ros_topic_name: /light_config
+  ros_type_name: std_msgs/msg/String
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /world/multicopter/material_color
+  gz_type_name: gz.msgs.MaterialColor
+  ros_topic_name: /material_color
+  ros_type_name: std_msgs/msg/String
+  direction: GZ_TO_ROS

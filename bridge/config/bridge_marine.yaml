@@ -1,0 +1,53 @@
+- gz_topic_name: /model/wamV/joint/left_engine_propeller_joint/cmd_thrust
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /wamv/left/thruster/cmd_thrust
+  ros_type_name: std_msgs/msg/Float64
+  direction: BIDIRECTIONAL
+
+- gz_topic_name: /model/wamV/joint/right_engine_propeller_joint/cmd_thrust
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /wamv/right/thruster/cmd_thrust
+  ros_type_name: std_msgs/msg/Float64
+  direction: BIDIRECTIONAL
+
+- gz_topic_name: /model/wamV/joint/left_engine_propeller_joint/enable_deadband
+  gz_type_name: gz.msgs.Bool
+  ros_topic_name: /wamv/left/thruster/enable_deadband
+  ros_type_name: std_msgs/msg/Bool
+  direction: BIDIRECTIONAL
+
+- gz_topic_name: /model/wamV/joint/right_engine_propeller_joint/enable_deadband
+  gz_type_name: gz.msgs.Bool
+  ros_topic_name: /wamv/right/thruster/enable_deadband
+  ros_type_name: std_msgs/msg/Bool
+  direction: BIDIRECTIONAL
+
+- gz_topic_name: /wamv/left/thruster/joint/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /wamv/left/thruster/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: BIDIRECTIONAL
+
+- gz_topic_name: /wamv/right/thruster/joint/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /wamv/right/thruster/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: BIDIRECTIONAL
+
+- gz_topic_name: /model/wamV/joint/left_engine_propeller_joint/ang_vel
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /wamv/left/thruster/ang_vel
+  ros_type_name: std_msgs/msg/Float64
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/wamV/joint/right_engine_propeller_joint/ang_vel
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /wamv/right/thruster/ang_vel
+  ros_type_name: std_msgs/msg/Float64
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /ocean_current
+  gz_type_name: gz.msgs.Vector3d
+  ros_topic_name: /ocean_current
+  ros_type_name: geometry_msgs/msg/Vector3
+  direction: GZ_TO_ROS

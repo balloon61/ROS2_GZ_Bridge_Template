@@ -1,0 +1,83 @@
+- gz_topic_name: /clock
+  gz_type_name: gz.msgs.Clock
+  ros_topic_name: /clock
+  ros_type_name: rosgraph_msgs/msg/Clock
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/panda/tf
+  gz_type_name: gz.msgs.Pose_V
+  ros_topic_name: /tf
+  ros_type_name: tf2_msgs/msg/TFMessage
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/panda/pose
+  gz_type_name: gz.msgs.Pose
+  ros_topic_name: /pose
+  ros_type_name: geometry_msgs/msg/PoseStamped
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/panda/odometry
+  gz_type_name: gz.msgs.Odometry
+  ros_topic_name: /odom
+  ros_type_name: nav_msgs/msg/Odometry
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /world/panda_world/model/panda/joint_state
+  gz_type_name: gz.msgs.Model
+  ros_topic_name: /joint_states
+  ros_type_name: sensor_msgs/msg/JointState
+  direction: GZ_TO_ROS
+
+- gz_topic_name: /model/panda/cmd_pose
+  gz_type_name: gz.msgs.Pose
+  ros_topic_name: /cmd_pose
+  ros_type_name: geometry_msgs/msg/PoseStamped
+  direction: ROS_TO_GZ
+
+- gz_topic_name: /model/panda/joint/panda_joint1/0/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /panda/joint1/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: ROS_TO_GZ
+
+- gz_topic_name: /model/panda/joint/panda_joint2/0/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /panda/joint2/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: ROS_TO_GZ
+
+- gz_topic_name: /model/panda/joint/panda_joint3/0/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /panda/joint3/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: ROS_TO_GZ
+
+- gz_topic_name: /model/panda/joint/panda_joint4/0/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /panda/joint4/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: ROS_TO_GZ
+
+- gz_topic_name: /model/panda/joint/panda_joint5/0/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /panda/joint5/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: ROS_TO_GZ
+
+- gz_topic_name: /model/panda/joint/panda_joint6/0/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /panda/joint6/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: ROS_TO_GZ
+
+- gz_topic_name: /model/panda/joint/panda_joint7/0/cmd_pos
+  gz_type_name: gz.msgs.Double
+  ros_topic_name: /panda/joint7/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  direction: ROS_TO_GZ
+
+- gz_topic_name: /model/panda/enable
+  gz_type_name: gz.msgs.Boolean
+  ros_topic_name: /panda/enable
+  ros_type_name: std_msgs/msg/Bool
+  direction: ROS_TO_GZ
